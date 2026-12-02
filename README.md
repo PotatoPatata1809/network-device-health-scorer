@@ -1,5 +1,7 @@
 # NetPulse
 
+https://network-device-health-scorer-pgt3.vercel.app/
+
 **Network Device Health Scorer — Synergy 2026 (HPE), Problem Statement #12**
 
 > We don't just score health — we tell you what will fail, when, and what breaks with it.
